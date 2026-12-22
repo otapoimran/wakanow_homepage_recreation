@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wakanow - Flight Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://kit.fontawesome.com/6d75c0145f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="https://www.wakanow.com/">
+            <img class="logo" src="https://www.wakanow.com/wakanow-logo.svg" alt="Wakanow">
+        </a>
+
+        <nav class="header-nav">
+            <a href="https://www.wakanow.com/flights">Flights</a>
+            <a href="https://www.wakanow.com/hotels">Hotels</a>
+            <a href="https://www.wakanow.com/packages">Packages</a>
+            <a href="https://www.wakanow.com/tours">Tours</a>
+            <a href="https://www.wakanow.com/visa">Visa</a>
+            <a href="https://www.wakanow.com/prime">Prime</a>
+            <a href="https://www.wakanow.com/manage-booking">Manage Booking</a>
+            <a href="https://www.wakanow.com/rides">Rides</a>
+            <a href="https://www.wakanow.com/travel-card">Travel Card</a>
+        </nav>
+
+        <div class="header-icons">
+
+            <img src="https://images.wakanow.com/Images/CountryFlagImage/gb.svg" class="country-flag">
+
+            <span class="language">EN</span>
+
+            <a href="https://www.wakanow.com/cart">
+                <img class="cart-icon"
+                    src="images/icon-icons (2).png"
+                    alt="Cart">
+            </a>
+
+            <button class="login-button">
+                Log in/Sign up
+            </button>
+
+            <a href="#" class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+
+        </div>
+        
+    </header>
+
+
+    <section class="banner">
+
+        <h1>One shop, Multiple deals</h1>
+
+        <div class="booking-card">
+
+            <nav class="travel-tabs">
+
+                <div class="tab-active">
+                    <i class="fa-solid fa-plane-up"></i>
+                    <span>Flights</span>
+                </div>
+
+                <div class="tab">
+                    <i class="fa-solid fa-hotel"></i>
+                    <span>Hotels</span>
+                </div>
+
+                <div class="tab">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Packages</span>
+                </div>
+
+                <div class="tab">
+                    <i class="fa-regular fa-map"></i>
+                    <span>Tours</span>
+                </div>
+
+                <div class="tab">
+                    <i class="fa-regular fa-square"></i>
+                    <span>Visa</span>
+                </div>
+                <div class="tab-not-shown">
+                    <i class="fa-solid fa-circle-plus"></i>
+                    <span>Travel Add-ons</span>
+                </div>
+
+            </nav>
+
+
+            <div class="booking-form">
+
+                <div class="trip-type">
+
+                    <button class="selected">Round trip</button>
+
+                    <button class="unselected">One way</button>
+
+                    <button class="unselected">Multi-city</button>
+
+                </div>
+
+                
+                <select class="class-select">
+
+                    <option>Economy</option>
+
+                    <option>Business</option>
+
+                    <option>First Class</option>
+
+                </select>
+
+
+                <div class="route-fields">
+
+                    <div class="location-field">
+
+                        <i class="fa-solid fa-location-dot location-icon"></i>
+
+                        <div class="field-content">
+
+                            <label>FROM</label>
+
+                            <input type="text" placeholder="City or airport">
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="swap-button">
+                        <i class="fa-solid fa-arrows-up-down"></i>
+                    </button>
+                    <button class="desktop-swap-button">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    </button>
+
+
+                    <div class="location-field">
+
+                        <i class="fa-solid fa-location-dot location-icon"></i>
+
+                        <div class="field-content">
+
+                            <label>TO</label>
+
+                            <input type="text" placeholder="City or airport">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="date-fields">
+
+                    <div class="date-field">
+
+                        <label>DEPARTURE</label>
+                         <!-- <input type="date"> -->
+                         <span>
+                            <i class="fa-regular fa-calendar"></i>Select date
+                         </span>
+
+                        
+
+                    </div>
+
+
+                    <div class="date-field">
+
+                        <label>RETURN</label>
+                        <!-- <input type="date"> -->
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            Select date
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="travellers">
+
+                    <i class="fa-regular fa-user traveller-icon"></i>
+
+                    <div class="traveller-info">
+
+                        <label>TRAVELLERS</label>
+
+                        <p>1 Adult</p>
+
+                    </div>
+
+                </div>
+
+
+                <button class="search-button">
+                    Search flights
+                </button>
+
+            </div>
+        </div>
+
+        <div>
+            <div class="info-subscribers">
+                <a class="info-subsriber"><i class="fa-regular fa-user"></i><p><b>2M+</b> travellers</p></a>
+                <a class="info-subsriber"><i class="fa-regular fa-headphones"></i><p><b>24/7</b> support</p></a>
+                <a class="info-subsriber"><i class="fa-solid fa-shield"></i><p><b>IATA</b> certified</p></a>
+                <a class="info-subsriber"><i class="fa-regular fa-credit-card"></i><p><b>Flexible</b> payment</p></a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="hotel-destinations">
+            
+            <div class="destinations-header">
+                <h2>Top Hotel Destinations</h2>
+
+                <a href="https://www.wakanow.com/hotels/search" class="see-all-link">
+                    See all<i class="fa-solid fa-chevron-right"></i>
+                </a>
+            </div>
+            <div class="destinations-container">
+                <a class="destination-card">
+                    <img 
+                        src="https://images-prod.wakanow.com/Images/Common/Deals/Dubai--NW.jpg"
+                        alt="Dubai"
+                        class="destination-image">
+
+                    <div class="destination-information">
+                        <p class="hotel-count">443+ HOTELS</p>
+                        <h3 class="destination-name">Dubai</h3>
+                        <p class="destination-country">United Arab Emirates</p>
+                    </div>
+                </a>
+
+                <a class="destination-card">
+                    <img 
+                        src="https://images-prod.wakanow.com/Images/Common/Deals/London--NW.jpg"
+                        alt="London"
+                        class="destination-image">
+                    <div class="destination-information">
+                        <p class="hotel-count">419+ HOTELS</p>
+                        <h3 class="destination-name">London</h3>
+                        <p class="destination-country">United Kingdom</p>
+                    </div>
+                </a>
+
+                <a class="desktop-destination-card destination-card">
+                    <img 
+                        src="https://images-prod.wakanow.com/Images/Common/Deals/Nairobi--NW.jpg"
+                        alt="Nairobi"
+                        class="destination-image">
+                    <div class="destination-information">
+                        <p class="hotel-count">299+ HOTELS</p>
+                        <h3 class="destination-name">Nairobi</h3>
+                        <p class="destination-country">Kenya</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        
+        <section class="flight-offers">
+            <div class="offers-header">
+                <div>
+                    <h2>Offers</h2>
+                    <div class="offers-link">
+                        <a class="selected-offers-link">All Offers</a>
+                        <a class="unselected-offers-link">Flights</a>
+                        <a class="unselected-offers-link">Hotels</a>
+                    </div>
+                </div>
+                <div class="offers-navigation">
+                    <a class="view-all-link">VIEW ALL</a>
+                    <button class="navigation-button previous-button"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="navigation-button next-button"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="offers-container">
+                <a href="https://www.wakanow.com/flights/search?origin=ABV&originName=Nnamdi%20Azikwe%20International%20Airport&destination=DOH&destinationName=Doha&departureDate=2027-01-06&tripType=round-trip&cabin=economy&adults=1&children=0&infants=0&returnDate=2027-01-18" class="offer-card">
+                    <img src="https://images.wakanow.com/Images/Common/top-flight-deals/NG/Medina.webp" alt="Medina" class="offer-image">
+                    <div class="offer-information">
+                        <div class="offer-labels">
+                            <span class="offer-type">FLIGHTS</span>
+                            <span class="offer-category">FRESH DEALS</span>
+                        </div>
+                        <h3 class="offer-route">Abuja → Doha</h3>
+                        <div class="route-underline"></div>
+                        <p class="offer-details">Egyptair · 12d · from ₦2,541,152</p>
+                        <span class="book-now-link">BOOK NOW</span>
+                    </div>
+                </a>
+
+                <a href="https://www.wakanow.com/flights/search?origin=ABV&originName=Nnamdi%20Azikwe%20International%20Airport&destination=LOS&destinationName=Murtala%20Muhammed%20International%20Airport&departureDate=2026-12-22&tripType=one-way&cabin=economy&adults=1&children=0&infants=0" class="offer-card">
+                    <img src="https://images.wakanow.com/Images/Common/top-flight-deals/Flight%20Deals%20Images/Jeddah.png" alt="Jeddah" class="offer-image">
+                    <div class="offer-information">
+                        <div class="offer-labels">
+                            <span class="offer-type">FLIGHTS</span>
+                            <span class="offer-category">FRESH DEALS</span>
+                        </div>
+                        <h3 class="offer-route">Abuja → Lagos</h3>
+                        <div class="route-underline"></div>
+                        <p class="offer-details">Aero · 1d · from ₦94,143</p>
+                        <span class="book-now-link">BOOK NOW</span>
+                    </div>
+                </a>
+
+                <a href="https://www.wakanow.com/flights/search?origin=LOS&originName=Murtala%20Muhammed%20International%20Airport&destination=IAD&destinationName=Washington%20Dulles&departureDate=2027-01-09&tripType=round-trip&cabin=economy&adults=1&children=0&infants=0&returnDate=2027-01-29" class="offer-card">
+                    <img src="https://images.wakanow.com/Images/Common/top-flight-deals/NG/Washington.webp" alt="Washington" class="offer-image">
+                    <div class="offer-information">
+                        <div class="offer-labels">
+                            <span class="offer-type">FLIGHTS</span>
+                            <span class="offer-category">FRESH DEALS</span>
+                        </div>
+                        <h3 class="offer-route">Lagos → Washington</h3>
+                        <div class="route-underline"></div>
+                        <p class="offer-details">Qatar Airways · 20d · from ₦2,112,446</p>
+                        <span class="book-now-link">BOOK NOW</span>
+                    </div>
+                </a>
+                
+                <a href="https://www.wakanow.com/flights/search?origin=LOS&originName=Murtala%20Muhammed%20International%20Airport&destination=ABV&destinationName=Nnamdi%20Azikwe%20International%20Airport&departureDate=2027-01-02&tripType=one-way&cabin=economy&adults=1&children=0&infants=0" class="offer-card desktop-offer">
+                    <img src="https://images.wakanow.com/Images/Common/top-flight-deals/Flight%20Deals%20Images/Johannesburg.png" alt="City skyline" class="offer-image">
+                    <div class="offer-information">
+                        <div class="offer-labels">
+                            <span class="offer-type">FLIGHTS</span>
+                            <span class="offer-category">FRESH DEALS</span>
+                        </div>
+                        <h3 class="offer-route">Lagos → Abuja</h3>
+                        <div class="route-underline"></div>
+                        <p class="offer-details">Aero · 1d · from ₦94,881</p>
+                        <span class="book-now-link">BOOK NOW</span>
+                    </div>
+                </a>
+            </div>
+
+    
+
+            <button class="view-more-button">View More Offers <i class="fa-solid fa-chevron-down"></i></button>
+        </section>
+
+        <section class="wakanow-prime">
+            <b class="wakanow-prime-writing"><i class="fa-solid fa-star" style="color: #ff8200;"></i>WAKANOW PRIME</b>
+            <h1>Member only savings on every trip</h1>
+            <p>Join Wakanow Prime and unlock exclusive discounts on flights, hotels and holiday packages.</p>
+            <ul class="check-list">
+                <li><i class="fa-solid fa-circle-check"></i>Exclusive discounts on flights & hotels</li>
+                <li><i class="fa-solid fa-circle-check"></i>Priority customer support</li>
+                <li><i class="fa-solid fa-circle-check"></i>Complimentary access to select airport lounges worldwide</li>
+                <li><i class="fa-solid fa-circle-check"></i>Invitations to exclusive events and member-only trips</li>
+            </ul>
+            <button class="Join-Wakanow-Prime"><a>Join Wakanow Prime</a></button>
+        </section>
+
+        <section class="app-section">
+            <div>
+                <h2>Book on the go</h2>
+                <p class="app-description">
+                    Get exclusive app-only deals, manage bookings,
+                    and receive real-time flight updates.
+                </p>
+
+                <div class="app-downloads">
+                    <a href="https://apps.apple.com/us/app/id1467891138" class="app-store-button">
+                        <i class="fa-brands fa-apple"></i>
+                        <div class="store-information">
+                            <span>Download on the</span>
+                            <b>App Store</b>
+                        </div>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.wakanow.android" class="app-store-button">
+                        <i class="fa-brands fa-google-play"></i>
+                        <div class="store-information">
+                            <span>Get it on</span>
+                            <b>Google Play</b>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="app-offer-card">
+                <p class="get-on">GET ON</p>
+                <div class="small-store-buttons">
+                    <a href="https://apps.apple.com/us/app/id1467891138" class="small-store-button">
+                        <i class="fa-brands fa-apple"></i>
+                        App Store
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.wakanow.android" class="small-store-button">
+                        <i class="fa-brands fa-google-play"></i>
+                        Google Play
+                    </a>
+                </div>
+                <h3>Cheaper on the App</h3>
+                <p class="app-offer-description">
+                    Save up to 15% on flights and hotels when you
+                    book through the Wakanow app.
+                </p>
+                <div class="app-benefits">
+                    <span>App-only prices</span>
+                    <span>Instant notifications</span>
+                    <span>Offline access</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <h2>Never miss a deal</h2>
+            <p class="newsletter-description">
+                Get the best flight and hotel deals straight
+                to your inbox.
+            </p>
+            <form class="newsletter-form">
+                <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
+                <button type="submit" class="subscribe-button">
+                    Subscribe
+                </button>
+            </form>
+
+            <p class="newsletter-note">
+                No spam. Unsubscribe anytime in one click.
+            </p>
+        </section>
+
+        <p class="long-line"></p>
+
+        <section class="writings-before-footer">
+            <h1>Book the Cheapest Flights, Cheapest Flight Tickets, Hotels and Vacation Packages With Wakanow</h1>
+            <p>Wakanow is Africa's premier Tour Operator, Travel Arranger, online travel booking company and the best cheap flight ticket booking company in Nigeria. Wakanow understands that Nigerians love to book cheap flights & even find the most affordable flight tickets available so we provide our customers with a one-stop booking portal for cheap airline tickets, Hotels, Visa Assistance, Holiday Packages, Airport Transfers, a Loyalty program, and many more.</p>
+            <p>Here you get to search, compare, book flights from domestic and international Airlines like Arik Air, Air Peace, Ibom Air & Saudi Airlines and you even get to discover popular destinations that most Nigerians like you love to visit, e.g. flights from Lagos to London, Lagos to Abuja & Lagos to Port Harcourt flights. To provide the best travel experience for you, we have an interactive call center, 32 physical travel centers and a dedicated travel center located at international airports for your convenience. We have established a presence in the United Kingdom (UK), the United Arab Emirates (UAE), Ghana, Gambia, Sierra Leone, Tanzania, Togo, Côte d'Ivoire, Cameroon, Benin, Kenya, Uganda, Rwanda, and Liberia. Our strategic relationships with Travel Partners ensure we offer the best travel deals to our customers, every time. Book last-minute flight & hotel deals now.</p>
+            <h1>Why Choose Wakanow for Your Cheapest Airline Flight Booking?</h1>
+            <p>Wakanow founded in 2008, headquartered in Lagos Nigeria has built a reputation for providing the cheap and affordable flight booking service for every Nigerian. Besides our years of experience at providing the best flight booking service against our competitors, below are top <b>4 reasons why you should choose wakanow for your cheap flight booking.</b></p>
+            <h1>Competitive Pricing & No Hidden Fees:</h1>
+            <p>For every flight booking on Wakanow, you can trust that the price is not just the cheapest, but the best and most transparent price available. Whether you're flying locally or internationally, we ensure you get real value with no hidden fees. For example, if you're booking an international flight from Lagos to London, With Wakanow, you’re not just getting the cheapest flight ticket fare, you're getting the best value, complete transparency, and a hassle-free booking experience every time.</p>
+            <h1>Wide Selection of Airlines & Destinations:</h1>
+            <p>With Wakanow, you get access to multiple airlines and a vast network of destinations, ensuring you always find the perfect flight for your travel needs. Whether you're booking a domestic trip or an international getaway, we provide flexible options to suit every budget and schedule. We cover airlines and destinations in Nigeria, Ghana, Gambia, Sierra Leone, Tanzania, Togo, Côte d'Ivoire (CI), Cameroon, Benin (BJ), Kenya, Uganda, Rwanda, United Kingdom (UK), United Arab Emirates (UAE). For example, if you're flying from Lagos to Dubai, you can choose from top airlines like Emirates, Qatar Airways, and British Airways, with options for direct or connecting flights. Looking for local travel? Our domestic routes, like Lagos to Abuja, offer seamless connections with affordable fares and convenient flight times. Wherever you’re headed, Wakanow ensures you have the best airline options, unbeatable deals, and a stress-free booking experience.</p>            
+            <h1>Secure & Hassle-Free Booking Process :</h1>
+            <p>At Wakanow, we make booking your flights quick, easy, and secure. We’re designed to provide a smooth user experience, whether you're booking on a desktop or mobile device. You can browse flights, compare fares, and complete your reservation in just a few clicks. To ensure a hassle-free payment process, we offer multiple secure payment options, including credit and debit cards, mobile wallets, bank transfers, and other trusted methods. Every transaction is encrypted for your security, giving you peace of mind while booking. Once your payment is processed, you’ll receive instant confirmation with all your flight details, ensuring a seamless and transparent experience from start to finish. Whether you're planning a last-minute trip or booking in advance, our reliable system ensures a smooth journey every step of the way.</p>
+            <h1>24/7 Customer Support & Assistance:</h1>
+            <p>Travel plans can change unexpectedly, and we’re here to help, anytime, anywhere. Our dedicated support team is available 24/7 to assist you with flight changes, cancellations, refunds, and any travel-related concerns. Whether you need to modify your booking, resolve payment issues, or get real-time updates on your flight, our experts are just a call, email, or chat away. With fast response times and personalized assistance, we ensure a stress-free travel experience from booking to arrival.</p>
+            <h1>Trusted and Verified Customer Reviews & Reputation ⭐⭐⭐⭐⭐</h1>
+            <p><b>Q1. How can I book a cheap flight in Nigeria?</b>You can book a cheap flight in Nigeria by searching for flights online and comparing prices from different airlines. Use travel websites like Wakanow to compare prices and find the best deals. Once you’ve found the cheapest flight, book it online. Double-check all of the information before confirming your booking. Pay for the flight using a credit card or other secure payment method. As soon as your payment clears, you’ll get a confirmation email containing your flight details. Keep this email in a safe place. Print out your ticket or boarding pass and bring it with you to the airport.</p>
+            <p><b>Q2. Which site is best for flight booking?</b>The best site for domestic and international flight booking depends on your needs, budget, and preferences. The most popular flight booking site to use is without a doubt, Wakanow. Not only have we stamped our brand in the soul of Nigeria, we also have setup offices in other parts of the world like Dubai and UK.</p>
+            <p><b>Q3. Can I use my NIN to book a flight? </b>Yes, you can use your NIN to book a flight. However, some airlines may require additional identification documents to verify your identity. Check with the airline you are traveling with for more information.</p>
+            <p><b>Q4. What is the cheapest day to buy plane tickets?</b> There isn't a specific "cheapest day" to buy plane tickets. The best way to get the most affordable prices is to book well in advance and regularly check the Wakanow site for deals.</p>
+            <p><b>Q5. How much is a ticket from Nigeria to the USA?</b> The cost of a ticket from Nigeria to the USA depends on various factors, including the type of ticket, time of year, airline, and trip length. Therefore, there is no single answer to this question.</p>
+            <p><b>Q6. Where and how can I get the cheapest flights?</b> Wakanow is the best place to find the cheapest flights. Visit any of our Travel Centers and speak with our seasoned travel agents who are always ready to help.</p>
+            <p><b>Q7. Which local flight is best in Nigeria?</b> The best local flight in Nigeria is Arik Air. Arik Air offers reliable and affordable flights to major cities in Nigeria, with a good reputation for on-time departures and arrivals. You can book a flight with Arik Air via Wakanow to access some of the best deals in the country.</p>
+            <p><b>Q8. Can I book a flight within Nigeria without a passport?</b> Yes, you can book a flight within Nigeria without a passport, provided you have other valid forms of identification such as a driver's license, National ID card, or Voter's card. Booking without any valid identification is not possible.</p>
+            <p><b>Q9. How much is a flight from Lagos to Abuja?</b> The cost of a ticket from Lagos to Abuja depends on the type of ticket, time of year, airline, and other factors. Typically, the price ranges from N50,000 to N60,000 for a one-way flight.</p>
+            <p><b>Q10. Can I travel to Abuja without a passport?</b> Yes, you can travel to Abuja without a passport as long as you provide other valid forms of identification such as a driver's license, National ID card, or Voter's card. Booking without any valid identification is not possible.</p>
+            <h1>Unlock the Best Travel Deals with Wakanow: Flights, Hotels, and More!</h1>
+            <p>Discover the ease of booking all your travel needs online with Wakanow. We provide access to the best deals on flights, hotels, and complete vacation packages, all from one convenient platform. Say goodbye to complex booking processes and hello to seamless travel planning. Whether you're seeking cheap domestic flights or planning an international adventure, Wakanow offers a wide range of options to suit your budget and preferences. Enjoy instant confirmation, exclusive online discounts, and the peace of mind that comes with booking through Africa's leading travel agency.</p>
+            <h1>Fly Now, Pay Later with Wakanow's Flexible Payment Options!</h1>
+            <p>Make your travel dreams a reality without immediate financial strain. With Wakanow's "Pay Small Small" option, you can secure your flight or vacation package today and pay in convenient installments. This flexible payment solution allows you to manage your travel budget effectively, ensuring you never miss out on incredible deals or your preferred travel dates. Whether you're booking flights, hotels, or complete packages, Wakanow provides hassle-free payment plans designed to make travel accessible for everyone. Book your next adventure now and experience the freedom of flexible payments with Wakanow.</p>
+        </section>
+
+        <footer>
+            <div class="title-paragraph">
+                <img src="https://www.wakanow.com/wakanow-logo.svg" class="logo">
+                <p>Africa's leading online travel company. Flights, hotels, holiday packages - pay in Naira.</p>
+            </div>  
+
+            <div class="product-div">  
+                <h3>Products</h3>
+                <a href="https://www.wakanow.com/flights">Flights</a>
+                <a href="https://www.wakanow.com/hotels">Hotels</a>
+                <a href="https://www.wakanow.com/packages">Holiday Packages</a>
+                <a href="https://www.wakanow.com/tours">Tours & Experiences</a>
+                <a href="https://www.wakanow.com/visa">Visa Services</a>
+                <a href="https://corporate.wakanow.com/?_gl=1*1r087i8*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Business Travel</a>
+                <a href="https://travelcard.kalabash54.com/">Travel Card</a>
+
+            </div>
+
+            <div class="support-div">  
+                <h3>Support</h3>
+                <a href="https://support.wakanow.com/?_gl=1*qy1r5k*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Help Centre</a>
+                <a href="https://www.wakanow.com/support/contact">Contact Us</a>
+                <a href="https://www.wakanow.com/manage-booking">Manage Booking</a>
+                <a href="https://support.wakanow.com/en/support/solutions/articles/63000262027-cancellation-and-changing-of-flight-ticket?_gl=1*qy1r5k*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Cancellation Policy</a>
+            </div>
+
+            <div class="company-div">  
+                <h3>Company</h3>
+                <a href="https://www.wakanow.com/about">About Wakanow</a>
+                <a href="https://content.wakanow.com/?_gl=1*qy1r5k*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Careers</a>
+                <a href="https://affiliates.wakanow.com/?_gl=1*1hekvs1*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Affiliate Programme</a>
+                <a href="https://blog.wakanow.com/?_gl=1*1hekvs1*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Blog</a>
+                <a href="https://referral.wakanow.com/en-ng?_gl=1*1hekvs1*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Refer a customer</a>
+                <a href="https://guide.wakanow.com/?_gl=1*1hekvs1*_ga*MTU2MjM1NzU4LjE3OTcxNTk1Nzc.*_ga_E5WE7N4M2F*czE3OTc3NTQ0NjMkbzE2JGcxJHQxNzk3NzU2MjA3JGo2MCRsMCRoNzExNjM5MjAx">Know Before You Go</a>
+            </div>
+
+            <div class="social-media-div">  
+                <a href="http://www.facebook.com/wakanowdotcom/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://twitter.com/Wakanowdotcom"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/wakanowdotcom/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/wakanow/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/user/wakanowdotcom"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="last-footer-div">
+                <p class="long-line-footer"></p>
+                <p class="copyright-statement">© 2026 Wakanow Online Travel Agency. All rights reserved.</p>
+                <div class="terms-and-policy">
+                    <a href="https://www.wakanow.com/legal/privacy">Privacy Policy</a>
+                    <a href="https://www.wakanow.com/legal/terms">Terms of Service</a>
+                    <a href="https://www.wakanow.com/legal/cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </footer>
+
+</body>
+</html>
